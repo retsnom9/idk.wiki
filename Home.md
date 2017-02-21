@@ -1,1 +1,1 @@
-Welcome to the idk wiki!
+https://github.com/retsnom9/idk/wiki/idk
