@@ -1,1 +1,1 @@
-https://github.com/retsnom9/idk/wiki/idk
+https://github.com/retsnom9/idk/wiki/Loading
