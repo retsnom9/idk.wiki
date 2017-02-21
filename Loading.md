@@ -1,1 +1,1 @@
-https://github.com/retsnom9/idk/wiki/Loading.
+[https://github.com/retsnom9/idk/wiki/Loading.](https://github.com/retsnom9/idk/wiki/Loading.)
