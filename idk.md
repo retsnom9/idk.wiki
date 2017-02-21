@@ -1,1 +1,1 @@
-ik
+https://github.com/retsnom9/idk/wiki
